@@ -1,0 +1,280 @@
+{
+  "id": "9dc31ed0-1a77-4a88-9a31-a8b5bfde92a8",
+  "version": "2.0",
+  "name": "TestSuite_99917",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [
+    {
+      "id": "b8388671-db95-4aef-ad83-455e6633a330",
+      "name": "UserStoryTest5",
+      "commands": [
+        {
+          "id": "39f1e341-d24b-47d4-a251-10d5fd1c2dd6",
+          "comment": "Abrir a página Battleship",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "b70ae7be-c417-4515-a7d0-3fd4dca5246b",
+          "comment": "Definir o tamanho da janela",
+          "command": "setWindowSize",
+          "target": "1353x1080",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7efeb20e-6386-4286-b87f-4ea67f967714",
+          "comment": "Abrir a classificação diária através de See all",
+          "command": "click",
+          "target": "linkText=See all",
+          "targets": [
+            [
+              "linkText=See all",
+              "linkText"
+            ],
+            [
+              "css=.text-end > .btn",
+              "css:finder"
+            ],
+            [
+              "xpath=//a[contains(text(),'See all')]",
+              "xpath:link"
+            ],
+            [
+              "xpath=//a[contains(@href, '/en/t/G5UTcZDoq')]",
+              "xpath:href"
+            ],
+            [
+              "xpath=//div[2]/a",
+              "xpath:position"
+            ],
+            [
+              "xpath=//a[contains(.,'See all')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "63463ce9-3c95-46d9-9345-47b2330f83fb",
+      "name": "UserStoryTest6",
+      "commands": [
+        {
+          "id": "af8c5ea0-748f-40f4-b792-dbb6dbf26ba9",
+          "comment": "Abrir a página Battleship",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "db168ecf-3a11-4dfa-949d-1b5a75533c67",
+          "comment": "Definir o tamanho da janela",
+          "command": "setWindowSize",
+          "target": "1353x1080",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "758045ef-ce0a-4815-9eba-0569bea08cc6",
+          "comment": "Abrir a classificação diária",
+          "command": "click",
+          "target": "linkText=See all",
+          "targets": [
+            [
+              "linkText=See all",
+              "linkText"
+            ],
+            [
+              "css=.text-end > .btn",
+              "css:finder"
+            ],
+            [
+              "xpath=//a[contains(text(),'See all')]",
+              "xpath:link"
+            ],
+            [
+              "xpath=//a[contains(@href, '/en/t/G5UTcZDoq')]",
+              "xpath:href"
+            ],
+            [
+              "xpath=//div[2]/a",
+              "xpath:position"
+            ],
+            [
+              "xpath=//a[contains(.,'See all')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "8cc0d666-8fc3-409f-910e-9d3a4f7360a5",
+          "comment": "Consultar o separador Matches",
+          "command": "click",
+          "target": "css=#mat-tab-link-serverApp1 .mdc-tab__text-label",
+          "targets": [
+            [
+              "css=#mat-tab-link-serverApp1 .mdc-tab__text-label",
+              "css:finder"
+            ],
+            [
+              "xpath=//a[@id='mat-tab-link-serverApp1']/span[2]/span",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//a[2]/span[2]/span",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "6a1dc2d7-afe1-4260-a443-3af0972b9c67",
+      "name": "UserStoryTest7",
+      "commands": [
+        {
+          "id": "42ac116d-6914-4622-9980-7713c5566406",
+          "comment": "Abrir a página Battleship",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "b03c1111-98cb-46b4-9fb1-57453f521700",
+          "comment": "Definir o tamanho da janela",
+          "command": "setWindowSize",
+          "target": "1353x1080",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "457cc8be-9227-4d1e-8e43-8ef1f4c42667",
+          "comment": "Selecionar Play with a friend",
+          "command": "click",
+          "target": "css=.w-100:nth-child(1) .flex-grow-1",
+          "targets": [
+            [
+              "css=.w-100:nth-child(1) .flex-grow-1",
+              "css:finder"
+            ],
+            [
+              "xpath=//span[2]/span",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "1068f395-6363-4546-98df-e58d05509d3a",
+          "comment": "Introduzir o nickname do jogador",
+          "command": "type",
+          "target": "css=input[placeholder='Nickname']",
+          "targets": [
+            [
+              "css=input[placeholder='Nickname']",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@placeholder='Nickname']",
+              "xpath:attributes"
+            ]
+          ],
+          "value": "Afonso99917"
+        },
+        {
+          "id": "8554212f-d8ef-4d33-95ff-227548f72428",
+          "comment": "Confirmar nickname e gerar convite",
+          "command": "click",
+          "target": "css=.p-3 > .btn",
+          "targets": [
+            [
+              "css=.p-3 > .btn",
+              "css:finder"
+            ],
+            [
+              "xpath=//button[@type='submit']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp2']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//footer/button",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Continue')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "59211ee7-ad95-468a-86b0-6149ab6b1210",
+      "name": "UserStoryTest8",
+      "commands": [
+        {
+          "id": "7b8bf178-095a-4c6f-8b7f-25aee07b3dfd",
+          "comment": "Abrir a página Battleship",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1b982efe-17b2-4a02-8737-36215bd283c8",
+          "comment": "Definir o tamanho da janela",
+          "command": "setWindowSize",
+          "target": "1353x1080",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "13e88680-f5e0-47ba-ad48-5a7efe154abe",
+          "comment": "Aceder ao formulário Create tournament",
+          "command": "click",
+          "target": "css=.position-relative > .front",
+          "targets": [
+            [
+              "css=.position-relative > .front",
+              "css:finder"
+            ],
+            [
+              "xpath=//a/span[2]",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "21516c03-2a5e-4169-af93-aed3224dbc77",
+      "name": "Default Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "b8388671-db95-4aef-ad83-455e6633a330",
+        "63463ce9-3c95-46d9-9345-47b2330f83fb",
+        "6a1dc2d7-afe1-4260-a443-3af0972b9c67",
+        "59211ee7-ad95-468a-86b0-6149ab6b1210"
+      ]
+    }
+  ],
+  "urls": [],
+  "plugins": []
+}
