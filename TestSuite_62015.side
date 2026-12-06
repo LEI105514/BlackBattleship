@@ -114,14 +114,14 @@
       "value": ""
     }, {
       "id": "be996e44-758b-4e87-871b-14fd9d1447ca",
-      "comment": "Deslocar a página para o rodapé",
+      "comment": "Deslocar a página para o topo",
       "command": "runScript",
       "target": "window.scrollTo(0,0)",
       "targets": [],
       "value": ""
     }, {
       "id": "5830c708-9c64-4935-8944-e5a63235ffbd",
-      "comment": "Deslocar a página para o rodapé",
+      "comment": "Deslocar a página para o topo",
       "command": "runScript",
       "target": "window.scrollTo(0,0)",
       "targets": [],
